@@ -24,7 +24,7 @@
   },
   "devDependencies": {
     "@eslint/js": "9.39.5",
-    "@minecraft/vanilla-data": "1.26.60",
+    "@minecraft/vanilla-data": "1.26.70",
     "@types/node": "22.20.5",
     "c8": "12.0.0",
     "eslint": "9.39.5",
